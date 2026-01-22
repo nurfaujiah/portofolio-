@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hobi Menulis — Inspirasi & Panduan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#7c3aed; --muted:#9aa4b2; --glass: rgba(255,255,255,0.04);
+      --radius:16px; font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#071029 0%, #081427 60%);color:#e6eef6;line-height:1.5}
+    .container{max-width:1100px;margin:40px auto;padding:24px}
+
+    header{display:flex;align-items:center;gap:18px}
+    .logo{width:68px;height:68px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#4f46e5);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;color:white;box-shadow:0 6px 18px rgba(124,58,237,0.18)}
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin-top:6px}
+
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:24px;margin-top:28px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:20px;border-radius:var(--radius);box-shadow:0 8px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+
+    .hero-left h2{margin-top:0}
+    .cta{display:inline-block;margin-top:12px;padding:10px 14px;border-radius:12px;background:linear-gradient(90deg,var(--accent),#4f46e5);text-decoration:none;color:white;font-weight:600}
+
+    .feature-list{display:flex;gap:12px;margin-top:18px}
+    .feature{flex:1;background:var(--glass);padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,0.02)}
+    .feature h4{margin:0 0 6px 0}
+
+    .sidebar img{width:100%;border-radius:12px;display:block}
+    .tips{margin-top:18px}
+
+    .posts{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:22px}
+    .post{display:flex;gap:12px}
+    .thumb{width:120px;height:80px;border-radius:8px;overflow:hidden;flex-shrink:0}
+    .thumb img{width:100%;height:100%;object-fit:cover}
+    .post h3{margin:0;font-size:16px}
+    .meta{color:var(--muted);font-size:13px}
+
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}
+    .gallery img{width:100%;height:140px;object-fit:cover;border-radius:10px}
+
+    footer{margin-top:40px;color:var(--muted);font-size:14px;text-align:center}
+
+    @media (max-width:920px){
+      .hero{grid-template-columns:1fr}
+      .posts{grid-template-columns:1fr}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:480px){
+      .container{padding:14px;margin:18px auto}
+      h1{font-size:20px}
+      .logo{width:56px;height:56px;font-size:18px}
+      .gallery img{height:110px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">HM</div>
+      <div>
+        <h1>Hobi Menulis</h1>
+        <p class="lead">Situs mini untuk penulis pemula & penggemar cerita — inspirasi, panduan, dan contoh tulisan.</p>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-left card">
+        <h2>Selamat datang, penulis!</h2>
+        <p>Menulis itu perjalanan—kecilkan langkah, terus berlatih, dan nikmati prosesnya. Di sini ada ide, teknik, dan contoh untuk membantu Anda menulis lebih percaya diri.</p>
+        <a class="cta" href="#tips">Mulai Membaca</a>
+
+        <div class="feature-list">
+          <div class="feature">
+            <h4>Ide Cerita</h4>
+            <p class="meta">Cepat dapatkan ide untuk cerpen, novel, atau tulisan nonfiksi.</p>
+          </div>
+          <div class="feature">
+            <h4>Teknik Menulis</h4>
+            <p class="meta">Struktur, dialog, dan gaya bahasa yang mudah dipelajari.</p>
+          </div>
+          <div class="feature">
+            <h4>Rutin & Tantangan</h4>
+            <p class="meta">Latihan singkat agar konsistensi tetap terjaga.</p>
+          </div>
+        </div>
+
+        <div id="tips" class="tips">
+          <h3>5 Tips Cepat untuk Mulai Menulis</h3>
+          <ol>
+            <li>Tetapkan waktu menulis singkat setiap hari (15–30 menit).</li>
+            <li>Mulai dari ide kecil: satu adegan atau satu kalimat.</li>
+            <li>Jangan sunting saat menulis draf pertama.</li>
+            <li>Baca banyak tulisan untuk memperkaya kosakata dan gaya.</li>
+            <li>Minta umpan balik dari pembaca tepercaya.</li>
+          </ol>
+        </div>
+      </div>
+
+      <aside class="sidebar">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1200&auto=format&fit=crop" />
+          <h4 style="margin-top:12px">Kutipan Pembuka</h4>
+          <p class="meta">"Menulis adalah cara kita berbicara tanpa suara." — Penulis anonim</p>
+        </div>
+
+        <div class="card" style="margin-top:14px;padding:14px">
+          <h4>Mulai Tantangan 7 Hari</h4>
+          <p class="meta">Setiap hari: tulis 200 kata. Hari ke-7, baca ulang dan perbaiki.</p>
+          <a class="cta" href="#" style="display:inline-block;margin-top:10px;padding:8px 12px;font-size:14px">Ikut Tantangan</a>
+        </div>
+      </aside>
+    </section>
+
+    <section class="card" style="margin-top:18px">
+      <h2>Contoh Tulisan Singkat</h2>
+      <div class="posts">
+        <article class="post">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=800&auto=format&fit=crop" /></div>
+          <div>
+            <h3>Malam di Kota Lama</h3>
+            <p class="meta">Cerpen • 420 kata</p>
+            <p>Dia berjalan pelan, menunggu lampu merah berganti... (contoh awal draf).</p>
+          </div>
+        </article>
+
+        <article class="post">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=800&auto=format&fit=crop" /></div>
+          <div>
+            <h3>Surat yang Tak Pernah Terkirim</h3>
+            <p class="meta">Puisi prosa • 260 kata</p>
+            <p>Dalam amplop itu ada nama yang tak ingin disebut lagi... (potongan puisi).</p>
+          </div>
+        </article>
+      </div>
+
+      <h3 style="margin-top:18px">Galeri Inspirasi</h3>
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=800&auto=format&fit=crop" />
+        <img src="https://images.unsplash.com/photo-1495121605193-b116b5b09a30?q=80&w=800&auto=format&fit=crop" />
+        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?q=80&w=800&auto=format&fit=crop" />
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:18px">
+      <h2>Form Kontak (demo)</h2>
+      <form onsubmit="alert('Ini hanya demo. Form tidak terkirim.');return false;" style="display:grid;gap:8px;margin-top:10px">
+        <input type="text" placeholder="Nama" />
+        <input type="email" placeholder="Email" />
+        <textarea rows="4" placeholder="Pesan"></textarea>
+        <button class="cta" style="width:160px">Kirim</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>© Hobi Menulis — Dibuat dengan ❤️</p>
+    </footer>
+  </div>
+</body>
+</html>
